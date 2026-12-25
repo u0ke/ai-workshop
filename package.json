@@ -1,0 +1,16 @@
+{
+  "name": "ai-workshop",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js",
+    "demo": "node --import ./demo.js server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
